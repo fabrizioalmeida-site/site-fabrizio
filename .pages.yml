@@ -1,0 +1,70 @@
+media:
+  input: estatico/img
+  output: /img
+content:
+  - name: artigos
+    label: Artigos
+    type: collection
+    path: conteudo/artigos
+    filename: '{primary}.md'
+    view:
+      fields: [titulo, area, data, publicado]
+      primary: titulo
+      sort: [data, titulo]
+      default:
+        sort: data
+        order: desc
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: publicado
+        label: Publicar no site
+        description: Desligado, o texto fica como rascunho e não aparece no site.
+        type: boolean
+        default: false
+      - name: area
+        label: Área
+        type: select
+        required: true
+        options:
+          values:
+            - Direito Administrativo
+            - Direito Médico
+            - Direito do Consumidor
+            - Direito Condominial
+            - Direito Empresarial
+            - Propriedade Industrial
+            - Direito das Águas
+      - name: data
+        label: Data
+        type: date
+        required: true
+      - name: resumo
+        label: Frase de abertura
+        description: Uma ou duas frases. Aparece na lista e no topo do artigo.
+        type: text
+        required: true
+      - name: destaques
+        label: Em resumo
+        description: De três a quatro pontos principais (opcional).
+        type: string
+        list: true
+      - name: imagem
+        label: Foto (opcional)
+        type: image
+      - name: imagem_descricao
+        label: Descrição da foto
+        description: Para leitores cegos ou com baixa visão.
+        type: string
+      - name: body
+        label: Texto
+        type: rich-text
+      - name: fontes
+        label: Fontes e leis citadas
+        type: text
+      - name: ordem
+        label: Posição (opcional)
+        description: Entre artigos da mesma data, o menor número aparece primeiro.
+        type: number
