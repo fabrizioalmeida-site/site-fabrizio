@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!--CABECA-->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b120d);--ink:light-dark(#2a1c14,#f3e9df);--soft:light-dark(#6a5548,#c4b0a1);--line:light-dark(#dfd3ca,#46342a);--link:light-dark(#82561a,#dfbc83);--nog:#38241a;--ouro:#d5af72}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Jost,'Century Gothic',sans-serif;overflow-x:clip}
+body{display:flex;flex-direction:column;min-height:100vh}main{flex:1 0 auto;display:flex;flex-direction:column}main>*{width:100%}main>.cont{flex:1 0 auto}
+h1,h2,h3{font-weight:500;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,52px)}h2{font-size:clamp(28px,3.6vw,38px)}h3{font-size:22px;line-height:1.2}
+p{margin:0 0 1em}a{color:var(--link)}img{display:block;max-width:100%}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,5vw)}
+.band{padding-block:clamp(40px,6vw,80px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:0;border-radius:3px;background:var(--ouro);color:#2a1a10;font:500 17px Jost,sans-serif;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}.vaz{background:none;color:#fff;border:1px solid var(--ouro)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#2a1a12;color:#fff}
+.top .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:24px;padding-block:6px}
+.top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.top b{font-weight:600;font-size:19px}
+.marca{gap:12px}.marca img{height:30px;width:auto}
+.top nav{display:flex;gap:22px}
+@media(max-width:680px){.top nav{gap:14px}}
+.top nav a{border-bottom:2px solid transparent}
+.top nav a[aria-current]{border-color:var(--ouro)}
+</style>
+<header class="top"><div class="w">
+<a class="marca" href="/#inicio"><img src="/img/simbolo.png" alt="" width="240" height="156"><b>Fabrizio Almeida</b></a>
+<nav aria-label="Principal"><a href="/#inicio">Início</a><a href="/#atuacao">Atuação</a><a href="/#artigos">Artigos</a><a href="/#sobre">Sobre</a><a href="/#contato">Contato</a></nav>
+</div></header>
+
+<main>
+<style>
+.hero{background:var(--nog);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:min(640px,82vh)}
+.hero>div{align-self:center;padding:48px 6vw 48px max(16px,5vw,calc((100vw - 1240px)/2 + 5vw))}
+.hero p{font-size:19px;color:#eadccf;margin:20px 0 28px;max-width:34em}
+.hero small{display:block;margin-top:26px;font-size:15px;color:#d9c5b4}
+.hero img{width:100%;height:100%;max-height:760px;object-fit:cover;object-position:50% 48%}
+@media(max-width:680px){.hero{grid-template-columns:1fr;min-height:0}.hero img{order:-1;height:42vh;min-height:300px;object-position:50% 43%}.hero>div{padding:28px 16px 40px}}
+</style>
+<section data-view="inicio">
+<div class="hero">
+<div><h1>Advocacia em Direito Administrativo, Médico e do Consumidor</h1>
+<p>Sou Fabrizio Almeida, advogado em Arapiraca. Atuo na defesa de servidores públicos e de candidatos em concursos, em questões de saúde e de consumo, na assessoria a condomínios e empresas e no registro de marcas no INPI.</p>
+<div class="acoes"><a class="btn" href="/#atuacao">Áreas de atuação</a><a class="btn vaz" href="/#artigos">Ler os artigos</a></div>
+<small>OAB/AL 7.677</small></div>
+<img src="/img/escritorio.jpg" alt="Fabrizio Almeida sentado à mesa de reunião do escritório, diante de uma parede de madeira" width="1024" height="1536">
+</div>
+</section>
+
+<style>
+.atu{background:light-dark(#f1e7dd,#2a1c14)}
+.atu h2{margin-bottom:28px}
+.areas h3{font-size:25px}
+.areas>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px clamp(24px,4vw,56px);padding:26px 0;border-top:1px solid var(--line)}
+.areas p{margin:10px 0 0;color:var(--soft);max-width:34ch}
+.areas ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(20px,3vw,40px)}
+.areas li{color:var(--soft);line-height:1.5}.areas b{display:block;font-weight:500;font-size:18px;color:var(--ink);margin-bottom:3px}
+.curta>div{padding:18px 0}.curta p{margin:0;max-width:none}
+.atu .btn{margin-top:16px}
+@media(max-width:760px){.areas>div,.areas ul{grid-template-columns:1fr}.areas ul{gap:16px}.areas p{max-width:none}.curta>div{gap:4px}}
+</style>
+<section class="band atu" data-view="inicio"><div class="w">
+<h2>Áreas de atuação</h2>
+<div class="areas curta">
+<div><h3>Direito Administrativo</h3><p>Servidores públicos, processo disciplinar, concursos públicos, nomeação e posse, licitações e contratos.</p></div>
+<div><h3>Direito Médico</h3><p>Responsabilidade civil, direitos do paciente, planos de saúde, prova e perícia, prevenção de conflitos.</p></div>
+<div><h3>Direito do Consumidor</h3><p>Consumo e saúde, cobranças, produtos e serviços, contratos.</p></div>
+<div><h3>Direito Condominial</h3><p>Convenção e regimento, assembleias e gestão, cobrança, convivência e obras, contratos.</p></div>
+<div><h3>Direito Empresarial</h3><p>Consultoria preventiva, contratos, societário, relação com o poder público.</p></div>
+<div><h3>Propriedade Industrial</h3><p>Análise prévia, pedido de registro, defesa e recursos, gestão da marca.</p></div>
+</div>
+<a class="btn" href="/#atuacao">Ver cada área em detalhe</a>
+</div></section>
+<section class="band atu" data-view="atuacao" hidden><div class="w">
+<h2>Áreas de atuação</h2>
+<div class="areas">
+<div><div><h3>Direito Administrativo</h3><p>A relação entre o cidadão, o servidor e o poder público, na esfera administrativa e na judicial.</p></div><ul>
+<li><b>Servidores públicos</b>Direitos funcionais ao longo da carreira: remuneração, gratificações e adicionais, progressão, licenças, remoção, acumulação de cargos e aposentadoria.</li>
+<li><b>Processo disciplinar</b>Defesa em sindicâncias e processos administrativos disciplinares, do primeiro ato ao recurso, com atenção ao contraditório, à prova e à proporcionalidade da sanção.</li>
+<li><b>Concursos públicos</b>Análise de edital, impugnações e recursos, eliminação em provas, títulos, exames médicos, avaliação psicológica, teste físico e investigação social.</li>
+<li><b>Nomeação e posse</b>Ordem de classificação, cadastro de reserva, preterição, contratação de temporários e prazo de validade do concurso.</li>
+<li><b>Licitações e contratos</b>Orientação a empresas em editais, habilitação, impugnações e recursos, execução do contrato, reequilíbrio econômico-financeiro e sanções.</li>
+</ul></div>
+<div><div><h3>Direito Médico</h3><p>Conflitos e prevenção na assistência à saúde, com base na leitura técnica dos documentos do atendimento.</p></div><ul>
+<li><b>Responsabilidade civil</b>Apuração de falhas em diagnóstico, tratamento, cirurgia, parto, anestesia, procedimento estético e controle de infecção, com a análise da conduta de cada envolvido.</li>
+<li><b>Direitos do paciente</b>Informação clara, consentimento, segunda opinião, sigilo, acompanhante e acesso ao prontuário, conforme o Estatuto dos Direitos do Paciente.</li>
+<li><b>Planos de saúde</b>Negativa de cobertura, carência, reembolso, reajuste, rede credenciada e cancelamento de contrato.</li>
+<li><b>Prova e perícia</b>Leitura do prontuário, reconstituição da sequência do atendimento, elaboração de quesitos e acompanhamento da perícia médica.</li>
+<li><b>Prevenção de conflitos</b>Termos de consentimento, contratos de prestação de serviços, registro e guarda de documentos.</li>
+</ul></div>
+<div><div><h3>Direito do Consumidor</h3><p>Equilíbrio nas relações de consumo, com destaque para os serviços de saúde.</p></div><ul>
+<li><b>Consumo e saúde</b>Aplicação do Código de Defesa do Consumidor a serviços médicos, hospitalares, laboratoriais e odontológicos e a planos de saúde.</li>
+<li><b>Cobranças</b>Cobrança indevida, serviços não contratados, devolução de valores e negativação irregular.</li>
+<li><b>Produtos e serviços</b>Defeito, garantia, atraso na entrega, descumprimento de oferta e direito de arrependimento.</li>
+<li><b>Contratos</b>Informação prévia, cláusulas abusivas, cancelamento e multas.</li>
+</ul></div>
+<div><div><h3>Direito Condominial</h3><p>Assessoria permanente ou pontual a condomínios, residenciais e associações de moradores.</p></div><ul>
+<li><b>Convenção e regimento</b>Elaboração, revisão e adequação das normas internas.</li>
+<li><b>Assembleias e gestão</b>Convocação, quóruns, atas, eleição de síndico, prestação de contas e deveres da administração.</li>
+<li><b>Cobrança</b>Taxas condominiais e associativas, notificações, acordos e medidas judiciais.</li>
+<li><b>Convivência e obras</b>Uso das áreas comuns, multas, barulho, animais, reformas e responsabilidade por danos.</li>
+<li><b>Contratos</b>Prestadores de serviço, administradoras, segurança, manutenção e obras.</li>
+</ul></div>
+<div><div><h3>Direito Empresarial</h3><p>Segurança jurídica para as decisões do dia a dia da empresa.</p></div><ul>
+<li><b>Consultoria preventiva</b>Orientação em decisões, análise de riscos e resposta a notificações.</li>
+<li><b>Contratos</b>Elaboração, revisão e negociação de contratos de fornecimento, prestação de serviços, parceria e locação comercial.</li>
+<li><b>Societário</b>Constituição, alterações contratuais, acordo entre sócios, entrada e retirada de sócio.</li>
+<li><b>Relação com o poder público</b>Participação em licitações, execução de contratos e defesa em procedimentos administrativos.</li>
+</ul></div>
+<div><div><h3>Propriedade Industrial</h3><p>Proteção da marca perante o Instituto Nacional da Propriedade Industrial (INPI).</p></div><ul>
+<li><b>Análise prévia</b>Pesquisa de marcas anteriores, escolha da classe e avaliação dos riscos de indeferimento.</li>
+<li><b>Pedido de registro</b>Depósito, acompanhamento do processo e cumprimento de exigências.</li>
+<li><b>Defesa e recursos</b>Oposição, manifestação, recurso contra indeferimento, nulidade e caducidade.</li>
+<li><b>Gestão da marca</b>Prorrogação do registro, transferência de titularidade e licença de uso.</li>
+</ul></div>
+</div>
+</div></section>
+
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:12px}
+.fil{display:flex;flex-wrap:wrap;gap:8px}
+.fil button{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:3px;background:none;color:var(--ink);font:400 16px Jost,sans-serif;cursor:pointer}
+.fil button[aria-pressed=true]{background:var(--nog);border-color:var(--ouro);color:#fff}
+.lista{list-style:none;margin:0;padding:0}
+.lista a{display:grid;grid-template-columns:170px 1fr 110px;gap:8px 32px;padding:26px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.lista a:hover h3{text-decoration:underline;text-decoration-color:var(--ouro);text-underline-offset:5px}
+.lista p{margin:8px 0 0;color:var(--soft);max-width:60ch}
+.lista span{font-size:15px;color:var(--soft)}.lista span:first-child{color:var(--link);font-weight:500}
+.lista span:last-child{text-align:right}
+@media(max-width:760px){.lista a{grid-template-columns:1fr auto}.lista div{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="band" data-view="inicio artigos" id="bloco-artigos"><div class="w">
+<div class="head"><h2>Artigos</h2><div class="fil" id="filtros" role="group" aria-label="Filtrar por tema"></div></div>
+<ul class="lista" id="lista"><!--LISTA--></ul>
+<p id="mais" hidden><a class="btn" href="/#artigos">Ver todos os artigos</a></p>
+</div></section>
+
+<style>
+.sobre{background:light-dark(#f1e7dd,#2a1c14)}
+.sobre .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.sobre img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:60% 30%}
+.sobre h2{margin-bottom:20px}.sobre p{max-width:62ch}
+.sobre dl{margin:28px 0 0;display:grid;grid-template-columns:auto 1fr;gap:10px 24px;border-top:1px solid var(--line);padding-top:20px}
+.sobre dt{color:var(--soft)}.sobre dd{margin:0}
+.form{grid-column:1/-1}.form ol{list-style:none;margin:16px 0 0;padding:0}
+.form li{display:grid;grid-template-columns:170px 1fr;gap:4px 32px;padding:18px 0;border-top:1px solid var(--line)}
+.form span,.form div{color:var(--soft)}.form b{display:block;font-weight:500;font-size:19px;line-height:1.3;color:var(--ink);margin-bottom:4px}
+@media(max-width:680px){.form li{grid-template-columns:1fr}.sobre .w{grid-template-columns:1fr}.sobre img{aspect-ratio:1;object-position:60% 28%}}
+</style>
+<section class="band sobre" data-view="inicio sobre"><div class="w">
+<img src="/img/sala.jpg" alt="Fabrizio Almeida em pé, apoiado em uma cadeira do escritório" width="1024" height="1536" loading="lazy">
+<div><h2>Sobre o autor</h2>
+<p>Atuo na advocacia há cerca de 20 anos e sou sócio fundador do escritório Virtuoso, Almeida &amp; Acioly Advocacia, em Arapiraca. Sou formado em Direito e em Administração Pública, e essa dupla formação orienta o que escrevo: explico o que a lei prevê e como ela é aplicada no dia a dia de pacientes, consumidores, servidores e gestores.</p>
+<p>Sou especialista em Direito Civil, Processo Civil e Direito Médico. Minha experiência se concentra no Direito Constitucional, no Direito Administrativo e na gestão pública.</p>
+<p>Sou Procurador Municipal de carreira desde 2009 e presido atualmente a 9ª Turma do Tribunal de Ética e Disciplina da OAB Alagoas. Fui Controlador Geral do Município de Arapiraca de 2017 a 2020. Também fui advogado da Agremiação Sportiva Arapiraquense, o ASA, e presidi o Conselho Deliberativo do clube.</p>
+<p>Sou discente do ProfÁgua, mestrado profissional em rede nacional coordenado pela Universidade Estadual Paulista (Unesp) e oferecido em Alagoas pela UNEAL. Pesquiso a gestão e a regulação dos recursos hídricos, com atenção ao abastecimento de água em municípios de pequeno porte.</p>
+<dl><dt>Escritório</dt><dd>Virtuoso, Almeida &amp; Acioly Advocacia, sócio fundador</dd><dt>Inscrição</dt><dd>OAB/AL 7.677</dd><dt>Currículo</dt><dd><a href="https://busca-cv-lattes.cnpq.br/curriculo/7310977199831308">Ver na Plataforma Lattes</a></dd></dl>
+</div>
+<div class="form"><h3>Trajetória</h3><ol>
+<li><span>Atual</span><div><b>Presidente da 9ª Turma do Tribunal de Ética e Disciplina</b>Ordem dos Advogados do Brasil, Seccional Alagoas</div></li>
+<li><span>Desde 2009</span><div><b>Procurador Municipal de carreira</b></div></li>
+<li><span>2017 a 2020</span><div><b>Controlador Geral do Município</b>Prefeitura de Arapiraca</div></li>
+<li><span>2014 a 2016</span><div><b>Presidente do Conselho Deliberativo</b>Agremiação Sportiva Arapiraquense (ASA)</div></li>
+<li><span>2009 a 2016</span><div><b>Advogado</b>Agremiação Sportiva Arapiraquense (ASA)</div></li>
+</ol></div>
+<div class="form"><h3>Formação acadêmica</h3><ol>
+<li><span>2026, em curso</span><div><b>Mestrado profissional em rede nacional em Gestão e Regulação de Recursos Hídricos (ProfÁgua)</b>Discente. Coordenação geral da Universidade Estadual Paulista (Unesp). Instituição parceira em Alagoas: Universidade Estadual de Alagoas (UNEAL)</div></li>
+<li><span>2019 a 2020</span><div><b>Especialização em Direito Médico</b>CERS, Complexo de Ensino Renato Saraiva</div></li>
+<li><span>2017 a 2018</span><div><b>Especialização em Direito Civil e Processo Civil</b>Universidade Estácio de Sá. Trabalho final sobre a estabilização da tutela de urgência antecedente</div></li>
+<li><span>2010 a 2015</span><div><b>Graduação em Administração Pública</b>Universidade Federal de Alagoas (UFAL). Trabalho final sobre escolas de tempo integral em Arapiraca</div></li>
+<li><span>2001 a 2005</span><div><b>Graduação em Direito</b>Centro de Estudos Superiores de Maceió (CESMAC). Trabalho final sobre os efeitos sucessórios da fecundação artificial post mortem</div></li>
+</ol></div>
+</div></section>
+
+<style>
+.imp{display:grid;gap:clamp(32px,5vw,56px);padding-block:clamp(48px,7vw,88px)}.imp .form p{margin:8px 0 0;color:var(--soft);max-width:62ch}
+.imp h2{margin:0}.imp .form li a{display:block;font-weight:500;font-size:19px;line-height:1.35;margin-bottom:4px}
+</style>
+<section data-view="sobre"><div class="w imp">
+<div class="form"><h2>Na imprensa</h2></div>
+<div class="form"><h3>O caso dos gêmeos trocados na maternidade</h3><p>O escritório atua na defesa dos pais dos gêmeos. Escrevi sobre o tema em <a class="inl" href="/artigos/gemeos-trocados/">Quando a pulseira falha</a>.</p><ol>
+<li><span>2 mar. 2025</span><div><a href="https://falaseriocarajas.com.br/noticia/20597/professora-grava-video-em-escola-e-mae-descobre-que-filho-foi-trocado-na-maternidade">Hospital nega a troca, e advogado dos pais fala sobre a prova</a>Fala Sério Carajás</div></li>
+<li><span>24 fev. 2025</span><div><a href="https://www.itatiaia.com.br/brasil/2025/02/24/hospital-nega-troca-de-bebes-em-maternidade-de-al-e-mae-questiona-onde-foi-entao">Hospital nega a troca de bebês, com declarações de Fabrizio Almeida</a>Rádio Itatiaia</div></li>
+<li><span>22 dez. 2024</span><div><a href="https://www.7segundos.com.br/arapiraca/noticias/2024/12/22/265965-video-advogada-fala-sobre-impasses-e-expectativas-para-desfecho-do-caso-de-gemeos-trocados-na-maternidade">Entrevista em vídeo com a advogada Márcia Acioly, do escritório</a>7Segundos</div></li>
+<li><span>15 dez. 2024</span><div><a href="https://g1.globo.com/fantastico/noticia/2024/12/15/meu-mundo-caiu-diz-mae-que-teve-gemeos-trocados-na-maternidade.ghtml">Reportagem do Fantástico sobre os gêmeos trocados na maternidade</a>g1 e Fantástico, TV Globo</div></li>
+</ol></div>
+<div class="form"><h3>Controladoria Geral de Arapiraca</h3><p>Notícias do período em que fui Controlador Geral do Município, de 2017 a 2020.</p><ol>
+<li><span>3 dez. 2019</span><div><a href="https://www.cadaminuto.com.br/noticia/350261/2019/12/03/prefeitura-de-arapiraca-cgu-e-mpe-promovem-programa-olho-vivo-no-dinheiro-publico">Abertura do programa Olho Vivo no Dinheiro Público, com a CGU e o Ministério Público</a>Cada Minuto</div></li>
+<li><span>17 jul. 2019</span><div><a href="https://radiosampaio.com.br/ministerio-publico-policia-civil-procon-e-prefeitura-vao-fiscalizar-precos-dos-combustiveis-em-arapiraca/">Reunião com a Polícia Civil sobre preços de combustíveis</a>Rádio Sampaio</div></li>
+<li><span>29 mar. 2019</span><div><a href="https://mail.fibam.edu.br/clipagem/ii-encontro-municipal-de-integracao-das-relacoes-de-consumo-e-realizado-em-arapiraca">II Encontro Municipal de Integração das Relações de Consumo</a>Cada Minuto, em reprodução da UNIAESO</div></li>
+<li><span>3 fev. 2017</span><div><a href="https://folhadealagoas.com.br/2017/02/03/arapiraca-controladoria-geral-do-municipio-traca-planejamento-anual-de-atuacao-sistematica/">Plano anual de atuação da Controladoria</a>Folha de Alagoas</div></li>
+<li><span>30 dez. 2016</span><div><a href="https://www.tnh1.com.br/noticia/nid/prefeito-eleito-de-arapiraca-rogerio-teofilo-anuncia-seu-secretariado/">Anúncio do secretariado municipal</a>TNH1</div></li>
+</ol></div>
+<div class="form"><h3>No site da Prefeitura de Arapiraca</h3><ol>
+<li><span>Ago. 2019</span><div><a href="https://web.arapiraca.al.gov.br/2019/08/mes-da-juventude-construcao-do-futuro-e-tema-de-palestra-nesta-sexta-30/">Palestra no Mês da Juventude</a></div></li>
+<li><span>15 jun. 2018</span><div><a href="https://web.arapiraca.al.gov.br/2018/06/arapiraca-recebe-o-projeto-escola-de-contas-conversando-com-o-gestor/">Escola de Contas do TCE Alagoas: a experiência de Arapiraca no controle interno</a></div></li>
+<li><span>12 abr. 2018</span><div><a href="https://web.arapiraca.al.gov.br/2018/04/arapiraca-adere-a-cadastro-nacional-que-divulga-dados-sobre-empresas-com-sancoes-administrativas/">Adesão ao cadastro nacional de empresas punidas</a></div></li>
+<li><span>27 mar. 2018</span><div><a href="https://web.arapiraca.al.gov.br/2018/03/prefeitura-propoe-nova-regulamentacao-de-eventos-para-produtores/">Audiência pública sobre a cobrança do ISS em eventos</a></div></li>
+<li><span>12 dez. 2017</span><div><a href="https://web.arapiraca.al.gov.br/2017/12/procon-arapiraca-reune-supermercadistas-e-lanca-a-campanha-de-olho-na-validade/">Lançamento da campanha De Olho na Validade</a></div></li>
+<li><span>16 jan. 2017</span><div><a href="https://web.arapiraca.al.gov.br/2017/01/controladoria-solicita-participacao-de-arapiraca-no-forum-de-combate-a-corrupcao/">Pedido de ingresso no Fórum de Combate à Corrupção</a></div></li>
+<li><span>1º jan. 2017</span><div><a href="https://web.arapiraca.al.gov.br/2017/01/ao-tomar-posse-rogerio-defende-transformacao-e-crescimento-de-arapiraca/">Posse no cargo</a></div></li>
+</ol></div>
+</div></section>
+
+<style>
+.cont{background:var(--nog);color:#fff}
+.cont .w{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(28px,5vw,72px);align-items:start}
+.cont p{color:#eadccf;max-width:46ch;margin:14px 0 0}
+.mail{font-size:clamp(20px,2.6vw,27px);overflow-wrap:anywhere;margin-bottom:16px}
+.tel a{color:#fff;white-space:nowrap;text-decoration-color:var(--ouro);text-underline-offset:4px}
+.mail a{color:#fff;text-decoration-color:var(--ouro);text-underline-offset:6px}
+@media(max-width:680px){.cont .w{grid-template-columns:1fr}}
+footer{background:#2a1a12;color:#d9c5b4;font-size:15px;padding-block:36px}
+footer .w{display:flex;flex-wrap:wrap;align-items:center;gap:24px 48px}footer .w>div{flex:1 1 280px}footer img{width:190px;height:auto}
+footer p{margin:0 0 6px;max-width:80ch}
+</style>
+<section class="band cont" data-view="inicio contato"><div class="w">
+<div><h2>Contato</h2><p>Sugestões de tema, convites para aulas e palestras, ou uma correção em algum texto: escreva.</p></div>
+<div><div class="mail"><a href="mailto:fabrizioalmeida@gmail.com">fabrizioalmeida@gmail.com</a></div><div class="acoes"><a class="btn" href="https://wa.me/5582996587035" target="_blank" rel="noopener">Conversar no WhatsApp</a><button class="btn vaz" id="copiar" type="button">Copiar e-mail</button></div><p class="tel">Telefone e WhatsApp: <a href="tel:+5582996587035">(82) 99658-7035</a></p><p class="tel">Instagram: <a href="https://www.instagram.com/fabrizioaalmeida" target="_blank" rel="noopener">@fabrizioaalmeida</a></p><p class="tel">LinkedIn: <a href="https://br.linkedin.com/in/fabrizio-almeida-b687a990" target="_blank" rel="noopener">Fabrizio Almeida</a></p><p>Virtuoso, Almeida &amp; Acioly Advocacia<br>Av. Deputada Ceci Cunha, 972, 1º andar, salas 3 e 4<br>Itapuã, Arapiraca, Alagoas<br>CEP 57314-105</p></div>
+</div></section>
+</main>
+<footer><div class="w"><img src="/img/logo-vaa.png" alt="Virtuoso, Almeida &amp; Acioly Advocacia" width="640" height="490"><div><p>Fabrizio Araújo Almeida, OAB/AL 7.677. Virtuoso, Almeida &amp; Acioly Advocacia.</p><p>Conteúdo informativo. Não substitui a análise de um caso concreto por profissional habilitado.</p></div></div></footer>
+
+<!--SCRIPT-->
+</body>
+</html>
