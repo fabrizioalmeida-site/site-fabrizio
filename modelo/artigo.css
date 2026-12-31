@@ -12,3 +12,9 @@
 .fonte{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
 .art .capa{width:100%;height:auto;margin-bottom:28px;border-radius:3px}.txt img{height:auto;margin:1.4em 0}
 .txt blockquote{margin:1.4em 0;padding-left:20px;border-left:3px solid var(--ouro);color:var(--soft)}
+.fala{margin:24px 0 34px}
+.txt .temas,.txt .leia{list-style:none;padding:0}.txt .temas{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;font:400 17px/1.5 Jost,sans-serif;color:var(--soft)}.temas li{margin:0}
+.temas b{display:block;font-weight:500;font-size:18px;color:var(--ink)}
+.txt .leia li{margin:0;border-top:1px solid var(--line)}.leia a{display:block;padding:12px 0;font:500 18px/1.35 Jost,sans-serif}
+.fim{margin-top:40px;padding:24px;background:light-dark(#f1e7dd,#2a1c14);border-radius:3px}
+@media(max-width:600px){.txt .temas{grid-template-columns:1fr}}

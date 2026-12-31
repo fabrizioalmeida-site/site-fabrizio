@@ -23,6 +23,9 @@ p{margin:0 0 1em}a{color:var(--link)}img{display:block;max-width:100%}
 .acoes{display:flex;flex-wrap:wrap;gap:12px}.vaz{background:none;color:#fff;border:1px solid var(--ouro)}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+footer{background:#2a1a12;color:#d9c5b4;font-size:15px;padding-block:36px}
+footer .w{display:flex;flex-wrap:wrap;align-items:center;gap:24px 48px}footer .w>div{flex:1 1 280px}footer img{width:190px;height:auto}
+footer p{margin:0 0 6px;max-width:80ch}
 </style>
 </head>
 <body>
@@ -50,13 +53,13 @@ p{margin:0 0 1em}a{color:var(--link)}img{display:block;max-width:100%}
 .hero p{font-size:19px;color:#eadccf;margin:20px 0 28px;max-width:34em}
 .hero small{display:block;margin-top:26px;font-size:15px;color:#d9c5b4}
 .hero img{width:100%;height:100%;max-height:760px;object-fit:cover;object-position:50% 48%}
-@media(max-width:680px){.hero{grid-template-columns:1fr;min-height:0}.hero img{order:-1;height:42vh;min-height:300px;object-position:50% 43%}.hero>div{padding:28px 16px 40px}}
+@media(max-width:680px){.hero{grid-template-columns:1fr;min-height:0}.hero img{order:-1;height:42vh;min-height:300px;object-position:50% 43%}.hero>div{padding:24px 16px 36px;display:flex;flex-direction:column}.hero .acoes{order:1;margin-top:20px}.hero p{order:2;margin-bottom:0}.hero small{order:3}.hero h1{font-size:32px}.hero img{height:36vh;min-height:240px}}
 </style>
 <section data-view="inicio">
 <div class="hero">
 <div><h1>Advocacia em Direito Administrativo, Médico e do Consumidor</h1>
 <p>Sou Fabrizio Almeida, advogado em Arapiraca. Atuo na defesa de servidores públicos e de candidatos em concursos, em questões de saúde e de consumo, na assessoria a condomínios e empresas e no registro de marcas no INPI.</p>
-<div class="acoes"><a class="btn" href="/#atuacao">Áreas de atuação</a><a class="btn vaz" href="/#artigos">Ler os artigos</a></div>
+<div class="acoes"><a class="btn" href="https://wa.me/5582996587035" target="_blank" rel="noopener">Conversar no WhatsApp</a><a class="btn vaz" href="/#atuacao">Áreas de atuação</a></div>
 <small>OAB/AL 7.677</small></div>
 <img src="/img/escritorio.jpg" alt="Fabrizio Almeida sentado à mesa de reunião do escritório, diante de uma parede de madeira" width="1024" height="1536">
 </div>
@@ -65,7 +68,7 @@ p{margin:0 0 1em}a{color:var(--link)}img{display:block;max-width:100%}
 <style>
 .atu{background:light-dark(#f1e7dd,#2a1c14)}
 .atu h2{margin-bottom:28px}
-.areas h3{font-size:25px}
+.areas h3{font-size:25px}.areas h3 a{color:inherit;text-decoration-color:var(--ouro);text-decoration-thickness:1px;text-underline-offset:6px}
 .areas>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px clamp(24px,4vw,56px);padding:26px 0;border-top:1px solid var(--line)}
 .areas p{margin:10px 0 0;color:var(--soft);max-width:34ch}
 .areas ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(20px,3vw,40px)}
@@ -225,9 +228,6 @@ p{margin:0 0 1em}a{color:var(--link)}img{display:block;max-width:100%}
 .tel a{color:#fff;white-space:nowrap;text-decoration-color:var(--ouro);text-underline-offset:4px}
 .mail a{color:#fff;text-decoration-color:var(--ouro);text-underline-offset:6px}
 @media(max-width:680px){.cont .w{grid-template-columns:1fr}}
-footer{background:#2a1a12;color:#d9c5b4;font-size:15px;padding-block:36px}
-footer .w{display:flex;flex-wrap:wrap;align-items:center;gap:24px 48px}footer .w>div{flex:1 1 280px}footer img{width:190px;height:auto}
-footer p{margin:0 0 6px;max-width:80ch}
 </style>
 <section class="band cont" data-view="inicio contato"><div class="w">
 <div><h2>Contato</h2><p>Sugestões de tema, convites para aulas e palestras, ou uma correção em algum texto: escreva.</p></div>
